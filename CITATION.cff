@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "p5.zine"
+authors:
+  - given-names: "Munus"
+    family-names: "Shih"
+    orcid: "https://orcid.org/0009-0002-7314-1587"
+  - given-names: "Tuan"
+    family-names: "Huang"
+  - given-names: "Iley"
+    family-names: "Cao"
+repository-code: "https://github.com/munusshih/p5.zine"
+url: "https://github.com/munusshih/p5.zine"
+abstract: "p5.zine is an open-sourced and friendly library for anyone curious about creative code and zine-making."
